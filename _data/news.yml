@@ -1,3 +1,8 @@
+- date: "2026-12-28"
+  text: 'Our paper entitled "PITD: Pruning-Induced Teacher Diversification for Multivariate Time-Series Anomaly Detection" has been accepted for publication in IEEE Sensors.'
+  link: "/publications"
+  link_label: "Publications"
+
 - date: "2026-11-27"
   text: "DAIL members received an Excellence Award (최우수상) at the 2026 Ajou University–Hanbat National University Joint Capstone Design Competition."
   link: "/album/"
